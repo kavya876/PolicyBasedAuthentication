@@ -1,0 +1,344 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DotNet\\PolicyAuthentication\\PolicyBasedAuthentication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3C33316A-7539-4684-8D44-7F3E0ABAD7CF}|..\\Managers\u0027\\Managers.csproj|d:\\dotnet\\policyauthentication\\managers\u0027\\authmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F158FA5C-05D7-419A-9568-B0A615CBAFE2}|PolicyBasedAuthentication.csproj|d:\\dotnet\\policyauthentication\\policybasedauthentication\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F158FA5C-05D7-419A-9568-B0A615CBAFE2}|PolicyBasedAuthentication.csproj|solutionrelative:controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F158FA5C-05D7-419A-9568-B0A615CBAFE2}|PolicyBasedAuthentication.csproj|d:\\dotnet\\policyauthentication\\policybasedauthentication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F158FA5C-05D7-419A-9568-B0A615CBAFE2}|PolicyBasedAuthentication.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F158FA5C-05D7-419A-9568-B0A615CBAFE2}|PolicyBasedAuthentication.csproj|d:\\dotnet\\policyauthentication\\policybasedauthentication\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F158FA5C-05D7-419A-9568-B0A615CBAFE2}|PolicyBasedAuthentication.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C33316A-7539-4684-8D44-7F3E0ABAD7CF}|..\\Managers\u0027\\Managers.csproj|d:\\dotnet\\policyauthentication\\managers\u0027\\usermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9D4CD98-DA47-40F4-A9B7-337ED446036D}|..\\Interfaces\\Interfaces.csproj|d:\\dotnet\\policyauthentication\\interfaces\\imanager\\iinmemorystore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{981217F1-D19C-4717-9F7F-2812526ECAD7}|..\\DataAccess\\DataAccess.csproj|d:\\dotnet\\policyauthentication\\dataaccess\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{981217F1-D19C-4717-9F7F-2812526ECAD7}|..\\DataAccess\\DataAccess.csproj|d:\\dotnet\\policyauthentication\\dataaccess\\entities\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{981217F1-D19C-4717-9F7F-2812526ECAD7}|..\\DataAccess\\DataAccess.csproj|d:\\dotnet\\policyauthentication\\dataaccess\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{981217F1-D19C-4717-9F7F-2812526ECAD7}|..\\DataAccess\\DataAccess.csproj|d:\\dotnet\\policyauthentication\\dataaccess\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F158FA5C-05D7-419A-9568-B0A615CBAFE2}|PolicyBasedAuthentication.csproj|d:\\dotnet\\policyauthentication\\policybasedauthentication\\profiles\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F158FA5C-05D7-419A-9568-B0A615CBAFE2}|PolicyBasedAuthentication.csproj|solutionrelative:profiles\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5567DA23-FE62-46CC-88EB-4F9AB2F5AE6D}|..\\Models\\Models.csproj|d:\\dotnet\\policyauthentication\\models\\dtos\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5567DA23-FE62-46CC-88EB-4F9AB2F5AE6D}|..\\Models\\Models.csproj|d:\\dotnet\\policyauthentication\\models\\dtos\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5567DA23-FE62-46CC-88EB-4F9AB2F5AE6D}|..\\Models\\Models.csproj|d:\\dotnet\\policyauthentication\\models\\dtos\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9D4CD98-DA47-40F4-A9B7-337ED446036D}|..\\Interfaces\\Interfaces.csproj|d:\\dotnet\\policyauthentication\\interfaces\\irepository\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9D4CD98-DA47-40F4-A9B7-337ED446036D}|..\\Interfaces\\Interfaces.csproj|d:\\dotnet\\policyauthentication\\interfaces\\imanager\\iauthmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9D4CD98-DA47-40F4-A9B7-337ED446036D}|..\\Interfaces\\Interfaces.csproj|d:\\dotnet\\policyauthentication\\interfaces\\imanager\\iusermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C33316A-7539-4684-8D44-7F3E0ABAD7CF}|..\\Managers\u0027\\Managers.csproj|d:\\dotnet\\policyauthentication\\managers\u0027\\jwttokenservice\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5567DA23-FE62-46CC-88EB-4F9AB2F5AE6D}|..\\Models\\Models.csproj|d:\\dotnet\\policyauthentication\\models\\constants\\errorconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C33316A-7539-4684-8D44-7F3E0ABAD7CF}|..\\Managers\u0027\\Managers.csproj|d:\\dotnet\\policyauthentication\\managers\u0027\\inmemorystore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\DotNet\\PolicyAuthentication\\PolicyBasedAuthentication\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\DotNet\\PolicyAuthentication\\PolicyBasedAuthentication\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAcwFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:59:40.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\DotNet\\PolicyAuthentication\\DataAccess\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "..\\DataAccess\\Context\\AppDbContext.cs",
+              "ToolTip": "D:\\DotNet\\PolicyAuthentication\\DataAccess\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "..\\DataAccess\\Context\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:57:18.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\DotNet\\PolicyAuthentication\\DataAccess\\Entities\\Customer.cs",
+              "RelativeDocumentMoniker": "..\\DataAccess\\Entities\\Customer.cs",
+              "ToolTip": "D:\\DotNet\\PolicyAuthentication\\DataAccess\\Entities\\Customer.cs",
+              "RelativeToolTip": "..\\DataAccess\\Entities\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:56:58.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\DotNet\\PolicyAuthentication\\DataAccess\\Entities\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "..\\DataAccess\\Entities\\ApplicationUser.cs",
+              "ToolTip": "D:\\DotNet\\PolicyAuthentication\\DataAccess\\Entities\\ApplicationUser.cs",
+              "RelativeToolTip": "..\\DataAccess\\Entities\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:56:45.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BaseRepository.cs",
+              "DocumentMoniker": "D:\\DotNet\\PolicyAuthentication\\DataAccess\\Repositories\\BaseRepository.cs",
+              "RelativeDocumentMoniker": "..\\DataAccess\\Repositories\\BaseRepository.cs",
+              "ToolTip": "D:\\DotNet\\PolicyAuthentication\\DataAccess\\Repositories\\BaseRepository.cs",
+              "RelativeToolTip": "..\\DataAccess\\Repositories\\BaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:56:15.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IInMemoryStore.cs",
+              "DocumentMoniker": "D:\\DotNet\\PolicyAuthentication\\Interfaces\\IManager\\IInMemoryStore.cs",
+              "RelativeDocumentMoniker": "..\\Interfaces\\IManager\\IInMemoryStore.cs",
+              "ToolTip": "D:\\DotNet\\PolicyAuthentication\\Interfaces\\IManager\\IInMemoryStore.cs",
+              "RelativeToolTip": "..\\Interfaces\\IManager\\IInMemoryStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:54:45.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "InMemoryStore.cs",
+              "DocumentMoniker": "D:\\DotNet\\PolicyAuthentication\\Managers\u0027\\InMemoryStore.cs",
+              "RelativeDocumentMoniker": "..\\Managers\u0027\\InMemoryStore.cs",
+              "ToolTip": "D:\\DotNet\\PolicyAuthentication\\Managers\u0027\\InMemoryStore.cs",
+              "RelativeToolTip": "..\\Managers\u0027\\InMemoryStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:54:15.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\DotNet\\PolicyAuthentication\\Models\\DTOs\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "..\\Models\\DTOs\\ApplicationUser.cs",
+              "ToolTip": "D:\\DotNet\\PolicyAuthentication\\Models\\DTOs\\ApplicationUser.cs",
+              "RelativeToolTip": "..\\Models\\DTOs\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:51:46.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\DotNet\\PolicyAuthentication\\Models\\DTOs\\Customer.cs",
+              "RelativeDocumentMoniker": "..\\Models\\DTOs\\Customer.cs",
+              "ToolTip": "D:\\DotNet\\PolicyAuthentication\\Models\\DTOs\\Customer.cs",
+              "RelativeToolTip": "..\\Models\\DTOs\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:51:14.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Result.cs",
+              "DocumentMoniker": "D:\\DotNet\\PolicyAuthentication\\Models\\DTOs\\Result.cs",
+              "RelativeDocumentMoniker": "..\\Models\\DTOs\\Result.cs",
+              "ToolTip": "D:\\DotNet\\PolicyAuthentication\\Models\\DTOs\\Result.cs",
+              "RelativeToolTip": "..\\Models\\DTOs\\Result.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:51:05.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "D:\\DotNet\\PolicyAuthentication\\PolicyBasedAuthentication\\Profiles\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "Profiles\\MappingProfile.cs",
+              "ToolTip": "D:\\DotNet\\PolicyAuthentication\\PolicyBasedAuthentication\\Profiles\\MappingProfile.cs",
+              "RelativeToolTip": "Profiles\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:44:00.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "D:\\DotNet\\PolicyAuthentication\\PolicyBasedAuthentication\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomerController.cs",
+              "ToolTip": "D:\\DotNet\\PolicyAuthentication\\PolicyBasedAuthentication\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "Controllers\\CustomerController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAwwDkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:43:02.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\DotNet\\PolicyAuthentication\\PolicyBasedAuthentication\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "D:\\DotNet\\PolicyAuthentication\\PolicyBasedAuthentication\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAuwDMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:42:39.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ErrorConstants.cs",
+              "DocumentMoniker": "D:\\DotNet\\PolicyAuthentication\\Models\\Constants\\ErrorConstants.cs",
+              "RelativeDocumentMoniker": "..\\Models\\Constants\\ErrorConstants.cs",
+              "ToolTip": "D:\\DotNet\\PolicyAuthentication\\Models\\Constants\\ErrorConstants.cs",
+              "RelativeToolTip": "..\\Models\\Constants\\ErrorConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:42:11.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserManager.cs",
+              "DocumentMoniker": "D:\\DotNet\\PolicyAuthentication\\Managers\u0027\\UserManager.cs",
+              "RelativeDocumentMoniker": "..\\Managers\u0027\\UserManager.cs",
+              "ToolTip": "D:\\DotNet\\PolicyAuthentication\\Managers\u0027\\UserManager.cs",
+              "RelativeToolTip": "..\\Managers\u0027\\UserManager.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAqwEcAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:41:24.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthManager.cs",
+              "DocumentMoniker": "D:\\DotNet\\PolicyAuthentication\\Managers\u0027\\AuthManager.cs",
+              "RelativeDocumentMoniker": "..\\Managers\u0027\\AuthManager.cs",
+              "ToolTip": "D:\\DotNet\\PolicyAuthentication\\Managers\u0027\\AuthManager.cs",
+              "RelativeToolTip": "..\\Managers\u0027\\AuthManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:41:12.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "D:\\DotNet\\PolicyAuthentication\\Managers\u0027\\JwtTokenService\\TokenService.cs",
+              "RelativeDocumentMoniker": "..\\Managers\u0027\\JwtTokenService\\TokenService.cs",
+              "ToolTip": "D:\\DotNet\\PolicyAuthentication\\Managers\u0027\\JwtTokenService\\TokenService.cs",
+              "RelativeToolTip": "..\\Managers\u0027\\JwtTokenService\\TokenService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:41:00.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IUserManager.cs",
+              "DocumentMoniker": "D:\\DotNet\\PolicyAuthentication\\Interfaces\\IManager\\IUserManager.cs",
+              "RelativeDocumentMoniker": "..\\Interfaces\\IManager\\IUserManager.cs",
+              "ToolTip": "D:\\DotNet\\PolicyAuthentication\\Interfaces\\IManager\\IUserManager.cs",
+              "RelativeToolTip": "..\\Interfaces\\IManager\\IUserManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:40:26.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IAuthManager.cs",
+              "DocumentMoniker": "D:\\DotNet\\PolicyAuthentication\\Interfaces\\IManager\\IAuthManager.cs",
+              "RelativeDocumentMoniker": "..\\Interfaces\\IManager\\IAuthManager.cs",
+              "ToolTip": "D:\\DotNet\\PolicyAuthentication\\Interfaces\\IManager\\IAuthManager.cs",
+              "RelativeToolTip": "..\\Interfaces\\IManager\\IAuthManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:40:12.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "D:\\DotNet\\PolicyAuthentication\\Interfaces\\IRepository\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "..\\Interfaces\\IRepository\\IGenericRepository.cs",
+              "ToolTip": "D:\\DotNet\\PolicyAuthentication\\Interfaces\\IRepository\\IGenericRepository.cs",
+              "RelativeToolTip": "..\\Interfaces\\IRepository\\IGenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:39:56.081Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

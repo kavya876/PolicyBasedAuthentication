@@ -1,0 +1,14 @@
+D:\DotNet\PolicyAuthentication\Models\bin\Debug\net8.0\Models.deps.json
+D:\DotNet\PolicyAuthentication\Models\bin\Debug\net8.0\Models.runtimeconfig.json
+D:\DotNet\PolicyAuthentication\Models\bin\Debug\net8.0\Models.dll
+D:\DotNet\PolicyAuthentication\Models\bin\Debug\net8.0\Models.pdb
+D:\DotNet\PolicyAuthentication\Models\obj\Debug\net8.0\Models.csproj.AssemblyReference.cache
+D:\DotNet\PolicyAuthentication\Models\obj\Debug\net8.0\Models.GeneratedMSBuildEditorConfig.editorconfig
+D:\DotNet\PolicyAuthentication\Models\obj\Debug\net8.0\Models.AssemblyInfoInputs.cache
+D:\DotNet\PolicyAuthentication\Models\obj\Debug\net8.0\Models.AssemblyInfo.cs
+D:\DotNet\PolicyAuthentication\Models\obj\Debug\net8.0\Models.csproj.CoreCompileInputs.cache
+D:\DotNet\PolicyAuthentication\Models\obj\Debug\net8.0\Models.dll
+D:\DotNet\PolicyAuthentication\Models\obj\Debug\net8.0\refint\Models.dll
+D:\DotNet\PolicyAuthentication\Models\obj\Debug\net8.0\Models.pdb
+D:\DotNet\PolicyAuthentication\Models\obj\Debug\net8.0\Models.genruntimeconfig.cache
+D:\DotNet\PolicyAuthentication\Models\obj\Debug\net8.0\ref\Models.dll

@@ -1,0 +1,6 @@
+@PolicyBasedAuthentication_HostAddress = http://localhost:5038
+
+GET {{PolicyBasedAuthentication_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
